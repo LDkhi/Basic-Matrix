@@ -88,21 +88,3 @@ def inverse_matrix(m, r, c, eps=1e-9):
                     a_i[k][h] -= boi_so * a_i[col][h]
 
     return [[round(a_i[i][j], 4) for j in range(r, r * 2)] for i in range(r)]
-
-
-if __name__ == "__main__":
-    r, c = map(int, input("Nhập cỡ ma trận A: ").split())
-    m = []
-    for idx in range(r):
-        row = list(map(int, input(f"Nhập hàng {idx + 1}: ").split()))
-        if len(row) < c:
-            raise ValueError(f"Hàng {idx + 1} cần ít nhất {c} số nguyên.")
-        m.append(row[:c])
-
-    print("---\n" + matrix_in(m))
-    print(f"---\nrank= {matrix_rank(m, r, c)}")
-    try:
-        print(f"---\nDet(A)= {matrix_det(m, r, c)}")
-        print("---\nMa trận nghịch đảo:\n" + matrix_in(inverse_matrix(m, r, c)))
-    except ValueError as e:
-        print("---\nThông báo:", e)
