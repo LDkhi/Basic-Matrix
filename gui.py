@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
-from rank import matrix_in, matrix_rank, transp_matrix, matrix_det, inverse_matrix
+from calc import matrix_in, matrix_rank, transp_matrix, matrix_det, inverse_matrix
 
 bfont = ("Arial", 14, "bold")
 nfont = ("Arial", 11, "bold")
