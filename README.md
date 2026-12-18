@@ -8,3 +8,29 @@ Repo này là dự án cá nhân của Lê Duy Khôi-B26DCCN335, lập trình v�
 ## Công nghệ sử dụng
 - **Ngôn ngữ:** Python 3
 - **Giao diện (GUI):** Tkinter / `ttk`
+
+## Cài đặt và Chạy ứng dụng
+
+Yêu cầu hệ thống
+
+Đã cài đặt Python 3.x trên máy tính.
+
+Dự án chỉ sử dụng thư viện chuẩn của Python (tkinter), không yêu cầu cài đặt thêm thư viện ngoài.
+
+Các bước thực hiện
+
+Tải mã nguồn (Clone repository):
+
+git clone https://github.com/LDkhi/Basic-Matrix.git
+cd Basic-Matrix
+
+## Lưu ý cho người dùng Linux (Ubuntu/Debian): Nếu máy bạn chưa có sẵn tkinter, hãy cài đặt bằng lệnh:
+
+sudo apt-get install python3-tk
+
+## Chạy ứng dụng:
+
+python gui.py
+
+
+(Hoặc python3 gui.py tùy vào cấu hình môi trường của bạn)
